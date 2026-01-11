@@ -1,0 +1,26 @@
+{
+	"name": "Info String",
+	"scopeName": "source.info-string",
+	"patterns": [
+		{
+			"name": "string.unquoted",
+			"begin": "(\\\\)([^\\\\]+)(\\\\)",
+			"beginCaptures": {
+				"1": {
+					"name": "keyword.operator"
+				},
+				"2": {
+					"name": "constant.language"
+				},
+				"3": {
+					"name": "keyword.operator"
+				}
+			},
+			"end": "(?=\\\\)"
+		},
+		{
+			"match": "^[^\\\\]+",
+			"name": "keyword.control"
+		}
+	]
+}
